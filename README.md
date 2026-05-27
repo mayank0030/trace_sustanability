@@ -2,7 +2,6 @@
 
 Track water, electricity, fuel, and waste per production batch. Get a sustainability score out of 100. Export PDF report cards for buyers.
 
-Built for a 72-hour hackathon. Designed for Indian SME manufacturers — works on 2GB RAM Android phones over 4G. No login required.
 
 ## What it does
 
@@ -29,6 +28,4 @@ Open http://localhost:5173, go to Verify page, click "Seed Demo Data" to load 20
 
 Push to GitHub → connect to Netlify. The `netlify.toml` has everything you need. Or just drag `dist/` folder to app.netlify.com/drop.
 
-## Built for
 
-Wooble Hackathon 2026
